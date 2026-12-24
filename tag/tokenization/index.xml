@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>tokenization | Schwartz Lab</title>
+    <link>/tag/tokenization/</link>
+      <atom:link href="/tag/tokenization/index.xml" rel="self" type="application/rss+xml" />
+    <description>tokenization</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Fri, 09 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_2.png</url>
+      <title>tokenization</title>
+      <link>/tag/tokenization/</link>
+    </image>
+    
+    <item>
+      <title>More Than Words: Compositional Tokenization for Efficient Language Models</title>
+      <link>/publication/more_than_words/</link>
+      <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/more_than_words/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Vocab Diet: Reshaping the Vocabulary of LLMs with Vector Arithmetic</title>
+      <link>/publication/vocab_diet/</link>
+      <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/vocab_diet/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>SpeLLM: Character-Level Multi-Head Decoding</title>
+      <link>/publication/spellm/</link>
+      <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/spellm/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>From Tokens to Words: on the Inner Lexicon of LLMs</title>
+      <link>/publication/token2word/</link>
+      <pubDate>Wed, 22 Jan 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/token2word/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>

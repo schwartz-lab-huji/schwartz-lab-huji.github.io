@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Projects | Home</title>
+    <title>Projects | Schwartz Lab</title>
     <link>/project/</link>
       <atom:link href="/project/index.xml" rel="self" type="application/rss+xml" />
     <description>Projects</description>
@@ -13,10 +13,10 @@
     </image>
     
     <item>
-      <title>Biases in Datasets</title>
-      <link>/project/biases/</link>
+      <title>Alternatives to Transformers</title>
+      <link>/project/transformer_alternatives/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/project/biases/</guid>
+      <guid>/project/transformer_alternatives/</guid>
       <description></description>
     </item>
     
@@ -29,10 +29,10 @@
     </item>
     
     <item>
-      <title>Multimodality</title>
-      <link>/project/multimodal/</link>
+      <title>Tokenization</title>
+      <link>/project/tokenization/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/project/multimodal/</guid>
+      <guid>/project/tokenization/</guid>
       <description></description>
     </item>
     

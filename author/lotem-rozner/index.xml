@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Lotem Rozner | Home</title>
+    <title>Lotem Rozner | Schwartz Lab</title>
     <link>/author/lotem-rozner/</link>
       <atom:link href="/author/lotem-rozner/index.xml" rel="self" type="application/rss+xml" />
     <description>Lotem Rozner</description>
@@ -11,6 +11,19 @@
       <title>Lotem Rozner</title>
       <link>/author/lotem-rozner/</link>
     </image>
+    
+  </channel>
+</rss>
+or/lotem-rozner/</link>
+    </image>
+    
+    <item>
+      <title>Why Fine-Tuning Encourages Hallucinations and How to Fix It</title>
+      <link>/publication/why_fine-tuning_encourages/</link>
+      <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/why_fine-tuning_encourages/</guid>
+      <description></description>
+    </item>
     
   </channel>
 </rss>

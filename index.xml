@@ -1,30 +1,46 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Home</title>
+    <title>Schwartz Lab</title>
     <link>/</link>
       <atom:link href="/index.xml" rel="self" type="application/rss+xml" />
-    <description>Home</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 17 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <description>Schwartz Lab</description>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
     <image>
       <url>/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_2.png</url>
-      <title>Home</title>
+      <title>Schwartz Lab</title>
       <link>/</link>
     </image>
     
     <item>
+      <title>Beyond State Capacity: Why Retrieval Breaks in Mamba</title>
+      <link>/publication/beyond_state_capacity/</link>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <guid>/publication/beyond_state_capacity/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>To Compare, or Not to Compare: On Methodological Practices in Evaluating Social Bias</title>
       <link>/publication/to_compare_or/</link>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <guid>/publication/to_compare_or/</guid>
       <description></description>
     </item>
     
     <item>
-      <title>Beyond State Capacity: Why Retrieval Breaks in Mamba</title>
-      <link>/publication/beyond_state_capacity/</link>
-      <pubDate>Thu, 22 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>/publication/beyond_state_capacity/</guid>
+      <title>On the Secret Language of Large Language Models</title>
+      <link>/talk/secret_language/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/secret_language/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Post-training is (Massive) Supervised Learning</title>
+      <link>/publication/post-training_is_massive/</link>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/post-training_is_massive/</guid>
       <description></description>
     </item>
     
@@ -45,18 +61,18 @@
     </item>
     
     <item>
-      <title>Post-training is (Massive) Supervised Learning</title>
-      <link>/publication/post-training_is_massive/</link>
-      <pubDate>Tue, 09 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>/publication/post-training_is_massive/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Why Fine-Tuning Encourages Hallucinations and How to Fix It</title>
       <link>/publication/why_fine-tuning_encourages/</link>
       <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
       <guid>/publication/why_fine-tuning_encourages/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Green AI</title>
+      <link>/talk/green_ai/</link>
+      <pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/green_ai/</guid>
       <description></description>
     </item>
     
@@ -205,6 +221,14 @@
     </item>
     
     <item>
+      <title>The Future of Computational Linguistics in the LLM Age</title>
+      <link>/talk/acl2023_panel/</link>
+      <pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate>
+      <guid>/talk/acl2023_panel/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>Surveying (Dis)Parities and Concerns of Compute Hungry NLP Research</title>
       <link>/publication/surveying_disparities/</link>
       <pubDate>Thu, 29 Jun 2023 00:00:00 +0000</pubDate>
@@ -245,18 +269,18 @@
     </item>
     
     <item>
-      <title>Green AI</title>
-      <link>/talk/green_ai/</link>
-      <pubDate>Wed, 01 Mar 2023 00:00:00 +0000</pubDate>
-      <guid>/talk/green_ai/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>Morphosyntactic Probing of Multilingual BERT Models</title>
       <link>/publication/morphosyntactic_probing/</link>
       <pubDate>Wed, 01 Mar 2023 00:00:00 +0000</pubDate>
       <guid>/publication/morphosyntactic_probing/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Green AI</title>
+      <link>/talk/green_ai_older/</link>
+      <pubDate>Thu, 01 Dec 2022 00:00:00 +0000</pubDate>
+      <guid>/talk/green_ai_older/</guid>
       <description></description>
     </item>
     
@@ -850,10 +874,10 @@ Many of the lab&#39;s papers, e.g., &lt;a href=&#34;../publication/greenai/&#34;
     </item>
     
     <item>
-      <title>Biases in Datasets</title>
-      <link>/project/biases/</link>
+      <title>Alternatives to Transformers</title>
+      <link>/project/transformer_alternatives/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/project/biases/</guid>
+      <guid>/project/transformer_alternatives/</guid>
       <description></description>
     </item>
     
@@ -882,18 +906,18 @@ and attach a &lt;b&gt;2-page CV&lt;/b&gt;.&lt;br&gt;
     </item>
     
     <item>
-      <title>Multimodality</title>
-      <link>/project/multimodal/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>/project/multimodal/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>People</title>
       <link>/people/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>/people/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Tokenization</title>
+      <link>/project/tokenization/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>/project/tokenization/</guid>
       <description></description>
     </item>
     

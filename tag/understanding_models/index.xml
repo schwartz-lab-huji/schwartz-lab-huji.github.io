@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>understanding_models | Home</title>
+    <title>understanding_models | Schwartz Lab</title>
     <link>/tag/understanding_models/</link>
       <atom:link href="/tag/understanding_models/index.xml" rel="self" type="application/rss+xml" />
     <description>understanding_models</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Mon, 28 Jul 2025 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Thu, 17 Dec 2026 12:00:00 +0000</lastBuildDate>
     <image>
       <url>/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_2.png</url>
       <title>understanding_models</title>
@@ -13,10 +13,58 @@
     </image>
     
     <item>
-      <title>SpeLLM: Character-Level Multi-Head Decoding</title>
-      <link>/publication/spellm/</link>
-      <pubDate>Mon, 28 Jul 2025 00:00:00 +0000</pubDate>
-      <guid>/publication/spellm/</guid>
+      <title>Beyond State Capacity: Why Retrieval Breaks in Mamba</title>
+      <link>/publication/beyond_state_capacity/</link>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+      <guid>/publication/beyond_state_capacity/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Post-training is (Massive) Supervised Learning</title>
+      <link>/publication/post-training_is_massive/</link>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/post-training_is_massive/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Global Divergence, Local Convergence: Representation Geometry in SSMs and Transformers</title>
+      <link>/publication/global_divergence_local/</link>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/global_divergence_local/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Why Fine-Tuning Encourages Hallucinations and How to Fix It</title>
+      <link>/publication/why_fine-tuning_encourages/</link>
+      <pubDate>Thu, 23 Apr 2026 00:00:00 +0000</pubDate>
+      <guid>/publication/why_fine-tuning_encourages/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Vocab Diet: Reshaping the Vocabulary of LLMs with Vector Arithmetic</title>
+      <link>/publication/vocab_diet/</link>
+      <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/vocab_diet/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Context Length Alone Hurts LLM Performance Despite Perfect Retrieval</title>
+      <link>/publication/context_length_alone/</link>
+      <pubDate>Wed, 08 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/context_length_alone/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Follow the Flow: On Information Flow Across Textual Tokens in Text-to-Image Models</title>
+      <link>/publication/follow_the_flow/</link>
+      <pubDate>Fri, 04 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>/publication/follow_the_flow/</guid>
       <description></description>
     </item>
     

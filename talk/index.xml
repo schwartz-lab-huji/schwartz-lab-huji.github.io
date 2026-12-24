@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Invited Talks | Home</title>
+    <title>Invited Talks | Schwartz Lab</title>
     <link>/talk/</link>
       <atom:link href="/talk/index.xml" rel="self" type="application/rss+xml" />
     <description>Invited Talks</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Aug 2023 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>/images/icon_hu0b7a4cb9992c9ac0e91bd28ffd38dd00_9727_512x512_fill_lanczos_center_2.png</url>
       <title>Invited Talks</title>
@@ -13,10 +13,34 @@
     </image>
     
     <item>
+      <title>On the Secret Language of Large Language Models</title>
+      <link>/talk/secret_language/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>/talk/secret_language/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>Green AI</title>
+      <link>/talk/green_ai/</link>
+      <pubDate>Sat, 01 Nov 2025 00:00:00 +0000</pubDate>
+      <guid>/talk/green_ai/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>The Role of Data in Building Robust Models</title>
       <link>/talk/role_of_data/</link>
       <pubDate>Tue, 01 Aug 2023 00:00:00 +0000</pubDate>
       <guid>/talk/role_of_data/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>The Future of Computational Linguistics in the LLM Age</title>
+      <link>/talk/acl2023_panel/</link>
+      <pubDate>Tue, 11 Jul 2023 00:00:00 +0000</pubDate>
+      <guid>/talk/acl2023_panel/</guid>
       <description></description>
     </item>
     
@@ -30,9 +54,9 @@
     
     <item>
       <title>Green AI</title>
-      <link>/talk/green_ai/</link>
-      <pubDate>Wed, 01 Mar 2023 00:00:00 +0000</pubDate>
-      <guid>/talk/green_ai/</guid>
+      <link>/talk/green_ai_older/</link>
+      <pubDate>Thu, 01 Dec 2022 00:00:00 +0000</pubDate>
+      <guid>/talk/green_ai_older/</guid>
       <description></description>
     </item>
     
